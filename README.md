@@ -1,13 +1,13 @@
-# 🌾 Paddy Leaf Disease Detection using EfficientNet-B0
+#  Paddy Leaf Disease Detection using EfficientNet-B0
 
-## 📌 Project Overview
+##  Project Overview
 This project is a Deep Learning-based Paddy Leaf Disease Detection System that identifies diseases from paddy leaf images using the EfficientNet-B0 model.
 
 The system helps farmers detect diseases early and supports better crop management.
 
 ---
 
-## 🎯 Objectives
+##  Objectives
 
 - Detect paddy leaf diseases automatically
 - Improve classification accuracy using EfficientNet-B0
@@ -16,7 +16,7 @@ The system helps farmers detect diseases early and supports better crop manageme
 
 ---
 
-## 🦠 Diseases Detected
+##  Diseases Detected
 
 - Bacterial Leaf Blight
 - Brown Spot
@@ -24,7 +24,7 @@ The system helps farmers detect diseases early and supports better crop manageme
 
 ---
 
-## 🛠 Technologies Used
+##  Technologies Used
 
 - Python
 - PyTorch
@@ -36,14 +36,14 @@ The system helps farmers detect diseases early and supports better crop manageme
 
 ---
 
-## 📂 Project Files
+##  Project Files
 
 - mlminorproject.ipynb
 - mlminorproject.py
 
 ---
 
-## 📊 Model
+##  Model
 
 EfficientNet-B0 was used for image classification because it provides high accuracy with fewer parameters and lower computational cost.
 
